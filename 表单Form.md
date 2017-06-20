@@ -20,5 +20,25 @@ import FormInput from "weui-for-vue/src/components/form/input.vue"
 <div class="weui-cells weui-cells_form">
   <form-input label="" type="" placeholder="" v-model=""></form-input>
 </div>
+```
 
+# button
+## 属性
+```bash
+{
+            value:String,
+            type:{
+                type:String,
+                default:"weui-btn_default"
+            },
+            disabled:{
+                type:Boolean,
+                default:false
+            },
+            loading:{
+                type:Boolean,
+                default:false
+            },
+            click:Function
+        }
 ```
