@@ -33,7 +33,7 @@ import Alert from "weui-for-vue/src/components/dialog/alert.vue"
 <alert :show="show" :btn="btnText" :content="content" :callback="alertClick"></alert>
 ```
 
-# conform
+# confirm
 
 ### 属性
 ```bash
