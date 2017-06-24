@@ -29,7 +29,7 @@ import FormInput from "weui-for-vue/src/components/form/input.vue"
             value:String,
             type:{
                 type:String,
-                default:"weui-btn_default"
+                default:"weui-btn_default"//类名
             },
             disabled:{
                 type:Boolean,
@@ -52,3 +52,5 @@ import FormButton from "weui-for-vue/src/components/form/button.vue"
   <form-button :type="" value="确定" :click="click" :loading="" :disabled=""></form-button>
 </div>
 ```
+## 参考文档
+[button](https://github.com/Tencent/weui/wiki/Button)
