@@ -105,3 +105,6 @@ data(){
 }
 
 ```
+
+## 参考文档
+[picker](https://github.com/weui/weui.js/blob/master/docs/component/picker.md#picker)
