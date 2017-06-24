@@ -42,3 +42,13 @@ import FormInput from "weui-for-vue/src/components/form/input.vue"
             click:Function
         }
 ```
+## 使用
+```bash
+import {FormButton} from "weui-for-vue"
+或
+import FormButton from "weui-for-vue/src/components/form/button.vue"
+在vue中
+<div class="weui-cells weui-cells_form">
+  <form-button :type="" value="确定" :click="click" :loading="" :disabled=""></form-button>
+</div>
+```
