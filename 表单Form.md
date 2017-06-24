@@ -255,6 +255,6 @@ data(){
 
 ```
 ## 如图
-![图例](http://static.hztywl.cn/project/weui-for-vue/360截图20170624185452459.jpg)
+![图例](http://static.hztywl.cn/project/weui-for-vue/20170624185452459.jpg)
 ## 参考文档
 [datePicker](https://github.com/weui/weui.js/blob/master/docs/component/picker.md#datePicker)
